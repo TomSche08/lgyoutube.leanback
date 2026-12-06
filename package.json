@@ -1,7 +1,7 @@
 {
   "name": "com.lgyoutube.leanback",
   "version": "0.5.3",
-  "description": "LG YouTube Client for webOSTV (adFree)",
+  "description": "LG YouTube Client for webOSTV (adFREE)",
   "type": "module",
   "main": "index.js",
   "scripts": {
@@ -19,7 +19,7 @@
     "lint:prettier": "prettier --check .",
     "lint:all": "pnpm run \"/^lint:(?!all)/\""
   },
-  "repository": "github:webosbrew/youtube-webos",
+  "repository": "github:TomSche08/lgyoutube.leanback",
   "license": "GPL-3.0-only",
   "bugs": "https://github.com/TomSche08/lgyoutube.leanback/issues",
   "homepage": "https://github.com/TomSche08/lgyoutube.leanback#readme",
