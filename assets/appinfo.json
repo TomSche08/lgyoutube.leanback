@@ -12,7 +12,7 @@
   "iconColor": "#ffffff",
   "splashBackground": "splashBackground-v1.png",
   "imageForRecents": "imageForRecents.png",
-  "bgImage": "bgImage.png",
+  "bgImage": "bgImg.png",
   "support360Content": true,
   "checkUpdateOnLaunch": false,
   "accessibility": {
