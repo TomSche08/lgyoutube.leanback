@@ -1,15 +1,15 @@
 {
-  "id": "youtube.leanback.v4",
+  "id": "com.lgyoutube.leanback",
   "vendor": "webosbrew.org",
   "type": "web",
   "main": "index.html",
-  "title": "YouTube AdFree",
+  "title": "LG YouTube adFREE",
   "icon": "icon.png",
   "largeIcon": "largeIcon.png",
   "mediumLargeIcon": "mediumLargeIcon.png",
   "extraLargeIcon": "extraLargeIcon.png",
   "playIcon": "playIcon.png",
-  "iconColor": "#ff0000",
+  "iconColor": "#ffffff",
   "splashBackground": "splashBackground-v1.png",
   "imageForRecents": "imageForRecents.png",
   "bgImage": "bgImage.png",
@@ -33,5 +33,6 @@
   "dialAppName": "YouTube",
   "disableBackHistoryAPI": true,
   "supportGIP": true,
-  "wolwowlan": true
+  "wolwowlan": true,
+  "version": "0.5.3"
 }
